@@ -4,7 +4,7 @@
 программа, которая позволяет складывать, вычиать, умножать и делить
 
 ## Функции
-- `calculator(a, b, user)`
+- `calculator(a: float, b: float, user: str)`
 - `run_cal()`
 
 ## Параметры
